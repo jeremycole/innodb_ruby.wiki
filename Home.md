@@ -1,6 +1,18 @@
-## Installing innodb_ruby
+# Table of contents
 
-### Using RubyGems:
+- [Quick start](#quick-start)
+- [Basic tutorial](#basic-tutorial)
+- [Space File Structure](#space-file-structure)
+- [Page Structure](#page-structure)
+- [Index Structure](#index-structure)
+- [Record Structure](#record-structure)
+- [Record History](#record-history)
+- [Additional exploration](#additional-exploration)
+- [Using the innodb_ruby library](#using-the-innodb_ruby-library)
+
+# Quick start
+
+### Installing innodb_ruby using RubyGems
 
 To install as root:
 
@@ -14,7 +26,7 @@ To run:
 
     innodb_space ...
 
-Installing from Source Repository
+### Installing from Source Repository
 
 Clone repository:
 
@@ -25,7 +37,7 @@ To run:
 
     ruby -r rubygems -I lib bin/innodb_space ...
 
-# Basic Tutorial
+# Basic tutorial
 
 Basics of using ``innodb_space`` from the command line. There are two ways to start ``innodb_space``.
 
@@ -133,7 +145,7 @@ Summarize the history (undo logs) of a record:
 
     innodb_space -s ibdata1 -T sakila/film -p 7 -R 128 record-history
 
-# Additional Exploration
+# Additional exploration
 
 ### space-lists
 Show a summary of the lists (free, free_frag, full_frag, free_inodes, and full_inodes) for the space, including the list length and the list node information of the first and last pages in the list:
