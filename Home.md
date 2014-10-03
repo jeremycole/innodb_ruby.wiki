@@ -12,7 +12,7 @@
 
 # Quick start
 
-### Installing innodb_ruby using RubyGems
+### Installing using RubyGems
 
 To install as root:
 
